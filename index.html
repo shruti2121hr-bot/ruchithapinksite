@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruchitha | Neon Pink Edition</title>
+    <style>
+        /* 1. Deep Black Base */
+        body { 
+            background-color: #000000; 
+            margin: 0; 
+            padding: 80px 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 50% 50%, #1a000d 0%, #000000 100%);
+        }
+
+        /* 2. HEAVY NEON SIDE BORDERS */
+        body::before, body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            width: 12px;
+            height: 100%;
+            z-index: 100;
+            background: #ff1493;
+            box-shadow: 0 0 40px 15px #ff1493;
+            animation: borderPulse 2.5s infinite alternate;
+        }
+        body::before { left: 0; }
+        body::after { right: 0; }
+
+        @keyframes borderPulse {
+            from { opacity: 0.8; box-shadow: 0 0 30px 10px #ff1493; }
+            to { opacity: 1; box-shadow: 0 0 60px 25px #ff69b4; }
+        }
+
+        /* 3. Border Decorations (Left & Right) */
+        .sticker {
+            position: fixed;
+            font-size: 45px;
+            z-index: 101;
+            opacity: 0.8;
+            filter: drop-shadow(0 0 10px #ff1493);
+            animation: floatMove 5s infinite ease-in-out;
+        }
+        .left-side { left: 40px; }
+        .right-side { right: 40px; }
+        
+        #s1 { top: 10%; }
+        #s2 { top: 45%; }
+        #s3 { top: 75%; }
+        #s4 { top: 25%; }
+        #s5 { top: 60%; }
+
+        @keyframes floatMove {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-40px) scale(1.1); }
+        }
+
+        /* 4. Content Layout */
+        .container {
+            width: 85%;
+            max-width: 950px;
+            z-index: 10;
+            text-align: center;
+        }
+
+        .name-header { 
+            color: #ffffff; 
+            font-size: 60px; 
+            font-weight: 900;
+            text-shadow: 0 0 20px #ff1493, 0 0 40px #ff69b4;
+            margin-bottom: 60px;
+            letter-spacing: 2px;
+        }
+
+        /* 5. HEAVY PINK NEON PARAGRAPHS */
+        .neon-para {
+            text-align: justify;
+            line-height: 1.9;
+            color: #ffb6c1; 
+            font-size: 20px;
+            margin-bottom: 35px;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.85);
+            border: 3px solid #ff1493;
+            border-radius: 20px;
+            box-shadow: 0 0 25px #ff1493, inset 0 0 15px rgba(255, 20, 147, 0.3);
+            text-shadow: 0 0 5px rgba(255, 20, 147, 0.4);
+            transition: 0.3s;
+        }
+
+        .neon-para:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 45px #ff69b4;
+        }
+
+        /* 6. CINEMATIC NATURE PHOTO */
+        .nature-box {
+            width: 100%;
+            margin-top: 60px;
+            border: 8px solid #ff1493;
+            border-radius: 25px;
+            box-shadow: 0 0 60px #ff1493;
+            overflow: hidden;
+        }
+
+        .nature-box img {
+            width: 100%;
+            height: 550px; 
+            display: block;
+            object-fit: cover;
+        }
+
+        /* 7. GLOWING FOOTER */
+        .footer {
+            margin-top: 100px;
+            padding: 60px 20px;
+            border-top: 3px solid #ff1493;
+            width: 100%;
+            text-align: center;
+            background: linear-gradient(to top, #1a000d, transparent);
+        }
+
+        .email-btn {
+            color: #fff;
+            text-decoration: none;
+            font-size: 24px;
+            border: 3px solid #ff1493;
+            padding: 18px 50px;
+            border-radius: 50px;
+            box-shadow: 0 0 30px #ff1493;
+            transition: 0.4s;
+            background: rgba(255, 20, 147, 0.15);
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .email-btn:hover {
+            background: #ff1493;
+            box-shadow: 0 0 60px #ff69b4;
+            transform: scale(1.1);
+        }
+
+        .email-text {
+            color: #ffb6c1;
+            margin-top: 30px;
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sticker left-side" id="s1">💖</div>
+    <div class="sticker left-side" id="s2">✨</div>
+    <div class="sticker left-side" id="s3">🌸</div>
+    <div class="sticker right-side" id="s4">💕</div>
+    <div class="sticker right-side" id="s5">🎀</div>
+
+    <div class="container">
+        <h1 class="name-header">Myself Ruchitha</h1>
+
+        <div class="neon-para">As a dedicated learner in the field of technology, I am committed to exploring the intricate balance between functionality and aesthetic appeal. My journey in web development is driven by a desire to understand the core architectures that power the modern internet, specifically focusing on clean, efficient code that prioritizes the user experience above all else.</div>
+        
+        <div class="neon-para">I believe that professional growth is a continuous process that requires both technical discipline and creative open-mindedness. By immersing myself in the study of minimalist design, I aim to create digital environments that are not only visually striking but also intuitive and accessible to a global audience, ensuring a high standard of digital sophistication.</div>
+        
+        <div class="neon-para">A vital component of my personal identity is my passion for <b>Singing</b>. This artistic pursuit allows me to explore the nuances of vocal expression and emotional resonance. It serves as a creative outlet that enhances my ability to focus and helps me appreciate the rhythmic complexities that exist in both music and programming languages.</div>
+        
+        <div class="neon-para">Furthermore, the art of <b>Dancing</b> has taught me the importance of physical coordination and disciplined movement. Through dance, I have developed a deep understanding of spatial awareness and timing—skills that surprisingly translate into my approach to layout design and the structural flow of modern web interfaces.</div>
+        
+        <div class="neon-para">In addition to my artistic endeavors, I am an avid enthusiast of <b>Cycling</b>. This outdoor activity provides me with the physical endurance and mental clarity necessary to tackle complex problem-solving tasks. The focus required for long-distance cycling mirrors the persistence needed to debug complex code and finalize intricate project details.</div>
+        
+        <div class="neon-para">I have recently integrated <b>Swimming</b> into my routine, finding that the pool offers a unique environment for meditative focus and physical revitalization. The rhythmic nature of swimming laps allows for deep reflection, often leading to creative breakthroughs in my technical work while improving my overall stamina and lung capacity.</div>
+        
+        <div class="neon-para">Intellectual expansion is a core value of mine, which I satisfy through a deep-seated love for <b>Reading Books</b>. Literature offers a window into diverse perspectives and complex worlds, fostering an analytical mindset. This habit of constant reading ensures that my vocabulary and cognitive abilities are always evolving.</div>
+        
+        <div class="neon-para">Ultimately, my goal is to blend these various facets—singing, dancing, cycling, swimming, and reading—into a cohesive professional brand. I envision a future where I can leverage my technical skills and creative insights to contribute meaningfully to the tech industry, creating impactful digital solutions that reflect my dedication to excellence.</div>
+
+        <div class="nature-box">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200" alt="Nature Scene">
+        </div>
+
+        <div class="footer">
+            <a href="mailto:shruti2121hr@gmail.com" class="email-btn">Email Me</a>
+            <p class="email-text">shruti2121hr@gmail.com</p>
+        </div>
+    </div>
+
+</body>
+</html>
